@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.example.snake2025.GameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Simple control buttons overlay -->
+    <LinearLayout
+        android:id="@+id/controls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_gravity="bottom|end">
+
+        <ImageButton
+            android:id="@+id/btnUp"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:contentDescription="Up"
+            android:src="@android:drawable/arrow_up_float"
+            android:background="@android:color/darker_gray" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageButton
+                android:id="@+id/btnLeft"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@android:drawable/arrow_left_float"
+                android:background="@android:color/darker_gray" />
+            <ImageButton
+                android:id="@+id/btnRight"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@android:drawable/arrow_right_float"
+                android:background="@android:color/darker_gray" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnDown"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:src="@android:drawable/arrow_down_float"
+            android:background="@android:color/darker_gray" />
+    </LinearLayout>
+
+    <!-- small top bar for Auth / Leaderboard -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:layout_gravity="top"
+        android:gravity="center_vertical"
+        android:background="#55000000">
+
+        <Button
+            android:id="@+id/btnAuth"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login / Register" />
+
+        <Button
+            android:id="@+id/btnLeaderboard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Leaderboard"
+            android:layout_marginStart="12dp"/>
+    </LinearLayout>
+
+</FrameLayout>
